@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: payment-service-config
+  namespace: shop
+data:
+  SPRING_PROFILES_ACTIVE: "docker"
+  SERVICES_AUTH_URL: "http://auth-service:8080"
+  SPRING_KAFKA_BOOTSTRAP_SERVERS: "kafka:9092"
