@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: auth-postgres
+  namespace: shop
+spec:
+  clusterIP: None
+  selector:
+    app: auth-postgres
+  ports:
+    - port: 5432
+      targetPort: 5432

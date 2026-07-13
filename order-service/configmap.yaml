@@ -1,0 +1,11 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: order-service-config
+  namespace: shop
+data:
+  SPRING_PROFILES_ACTIVE: "docker"
+  SPRING_DATASOURCE_URL: "jdbc:postgresql://order-postgres:5432/order_db"
+  SERVICES_AUTH_URL: "http://auth-service:8080"
+  SERVICES_USER_URL: "http://user-service:8080"
+  SPRING_KAFKA_BOOTSTRAP_SERVERS: "kafka:9092"
